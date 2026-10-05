@@ -1,5 +1,24 @@
 [
   {
+    "id":"Photos from the meeting with the ambassador",
+    "title":"GHANA'S AMBASSADOR TO RUSSIA VISITS BELARUS, MEETS WITH GHANAIAN COMMUNITY EXECUTIVES IN MINSK",
+    "description":"Photos from the meeting with the ambassador",
+    "coverImage":"article/am1.jpeg",
+    "photos":[
+      "article/am1.jpeg",
+      "article/amxx.jpeg",
+      "article/am2.jpeg",
+      "article/am3.jpeg",
+      "article/am4.jpeg",
+      "article/am5.jpeg",
+      "article/am6.jpeg",
+      "article/am7.jpeg",
+      "article/am8.jpeg",
+      "article/am9.jpeg",
+      "article/am0.jpeg"
+    ]
+  },
+  {
     "id": "macon-trophy-2026",
     "title": "Macon Sports Trophy Celebration",
     "description": "Photos from the historic football victory in Macon, 2026.",
